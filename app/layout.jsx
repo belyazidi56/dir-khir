@@ -12,8 +12,18 @@ const instrumentSans = Instrument_Sans({
   variable: "--font-instrument-sans",
 });
 
+const siteUrl = (() => {
+  const raw = (process.env.NEXT_PUBLIC_URL ?? "http://localhost:3000").trim();
+  const withProtocol = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+  try {
+    return new URL(withProtocol);
+  } catch {
+    return new URL("http://localhost:3000");
+  }
+})();
+
 export const metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_URL ?? "http://localhost:3000"),
+  metadataBase: siteUrl,
   title: {
     default: "Dir Khir — Entraide entre citoyens",
     template: "%s · Dir Khir",
