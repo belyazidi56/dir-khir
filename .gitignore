@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# gabarit des variables (sans secrets) — à commiter
+!.env.example
