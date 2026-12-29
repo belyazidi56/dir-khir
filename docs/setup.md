@@ -9,3 +9,5 @@ If something does not work, check that the dependencies are installed and that t
 ## Before you start
 
 You need Node.js and npm installed on your computer. Clone the repository and open a terminal in its root folder. Run every command on this page from that folder.
+
+The installed version of Next.js requires Node.js 20.9 or later.
